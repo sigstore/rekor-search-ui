@@ -34,7 +34,7 @@
 		"sass": "^1.97.2"
 	},
 	"devDependencies": {
-		"@babel/core": "^7.28.6",
+		"@babel/core": "^7.29.21",
 		"@codecov/webpack-plugin": "^1.9.1",
 		"@testing-library/jest-dom": "^6.9.1",
 		"@testing-library/react": "^14.2.1",
